@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io Diagram"
+  short_description: "生成 draw.io 图表并按需导出"
+  default_prompt: "Use $drawio to create an editable draw.io diagram for this architecture or workflow."

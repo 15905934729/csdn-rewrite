@@ -1,0 +1,4 @@
+interface:
+  display_name: "CSDN Rewrite"
+  short_description: "将技术文章改写为 CSDN 博客风格"
+  default_prompt: "Use $csdn-rewrite to rewrite this technical article into a CSDN-style Markdown draft."

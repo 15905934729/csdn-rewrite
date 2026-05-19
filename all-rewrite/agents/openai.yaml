@@ -1,0 +1,4 @@
+interface:
+  display_name: "CSDN Full Rewrite"
+  short_description: "CSDN 改写、图表生成与审查流水线"
+  default_prompt: "Use $all-rewrite to convert this technical article into a CSDN-ready post with diagrams and review report."

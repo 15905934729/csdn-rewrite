@@ -1,0 +1,4 @@
+interface:
+  display_name: "CSDN Review"
+  short_description: "审查 CSDN 文章违禁词与逻辑漏洞"
+  default_prompt: "Use $csdn-review to review this CSDN Markdown draft for risky wording and logic issues."
